@@ -1,0 +1,6 @@
+{
+  "name": "English Presentation and Speaking Coach",
+  "description": "An interactive web application for improving English presentation, speaking, and interview skills using AI analysis.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
